@@ -144,6 +144,6 @@ University of Florida — Physics Department, Laboratory of Computational Biophy
 
 For questions or feedback:
 
-- Hoda Akl — hodaakl@ufl.edu
+- Hoda Akl — hodaakl@gmail.com
 - Brooke Emison — bemison@ufl.edu
 - Purushottam Dixit — pdixit@ufl.edu
