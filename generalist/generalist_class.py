@@ -1,8 +1,8 @@
 import torch 
 import numpy as np
 import time
-from inference_fns import calc_deri , calc_loglikelihood , adaptive_newparams
-from data_process_fns import Binarify 
+from .inference_fns import calc_deri , calc_loglikelihood , adaptive_newparams
+from .data_process_fns import Binarify
 # define the class 
 
 class Generalist:
